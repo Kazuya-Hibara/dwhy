@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Default decision store (created at runtime by dwhy)
+.dwhy/
+
+# OS cruft
+.DS_Store
+
+# Build/handoff artifact (not part of the published repo)
+.build-report.md
+
+# Harness session scratch
+.omc/
